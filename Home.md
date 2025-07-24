@@ -20,7 +20,7 @@
 
 #### 🧷 규칙 수립
 
-- ✍️ [Git Commit 규칙](./규칙수립-커밋)
+- ✍️ [Git Commit 규칙](https://www.conventionalcommits.org/ko/v1.0.0/)
 - 🔀 [PR 작성 및 머지 기준](./규칙수립-PR)
 - 🎨 [네이밍 컨벤션 및 코드 컨벤션 (Airbnb)](./규칙수립-코드스타일)
 
