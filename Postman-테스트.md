@@ -145,19 +145,19 @@
 
 | 기능                      | API                              | 응답   | Postman  |
 |--------------------------|----------------------------------|--------|----------|
-| 계약 등록                 | POST /contracts                  | 201 OK |  |
-| 계약 목록 조회            | GET /contracts                   | 200 OK |  |
-| 계약 수정                | PATCH /contracts/{contractId}     | 200 OK |  |
-| 계약 삭제                | DELETE /contracts/{contractId}    | 200 OK | |
-| 계약용 차량 목록 조회     | GET /contracts/cars               | 200 OK |  |
-| 계약용 고객 목록 조회     | GET /contracts/customers          |         |         |
-| 계약용 유저 목록 조회     | GET /contracts/users              | 200 OK |  |
+| 계약 등록                 | POST /contracts                  |  |  |
+| 계약 목록 조회            | GET /contracts                   |  |  |
+| 계약 수정                | PATCH /contracts/{contractId}     |  |  |
+| 계약 삭제                | DELETE /contracts/{contractId}    |  | |
+| 계약용 차량 목록 조회     | GET /contracts/cars               | |  |
+| 계약용 고객 목록 조회     | GET /contracts/customers          |     |         |
+| 계약용 유저 목록 조회     | GET /contracts/users              |  |  |
 
 ### 📒 계약서 API 테스트
 
 | 기능                           | API                                                     | 응답   | Postman|
 |--------------------------------|---------------------------------------------------------|--------|------|
-| 계약서 업로드 시 계약 목록 조회    | GET /contractDocuments                                  | 201 OK |      |
-| 계약서 추가 시 계약 목록 조회    | GET /contractDocuments/draft                            | 200 OK |      | 
-| 계약서 업로드                   | POST /contractDocuments/upload                          | 200 OK |      |
-| 계약서 다운로드                 | GET /contractDocuments/{contractDocumentId}/download    | 200 OK |      |
+| 계약서 업로드 시 계약 목록 조회    | GET /contractDocuments                                  |  |      |
+| 계약서 추가 시 계약 목록 조회    | GET /contractDocuments/draft                            |  |      | 
+| 계약서 업로드                   | POST /contractDocuments/upload                          | |      |
+| 계약서 다운로드                 | GET /contractDocuments/{contractDocumentId}/download    | |      |
