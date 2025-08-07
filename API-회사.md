@@ -1,4 +1,4 @@
-# 회사(Company)
+
 ## 회사 등록(post)
 ### request body
 ```
