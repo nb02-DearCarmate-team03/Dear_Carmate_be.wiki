@@ -90,7 +90,7 @@
 | 차량 수정                 | PATCH /cars/{carId}               | 200 OK | 🟢 성공 |
 | 차량 삭제                 | DELETE/cars/{carId}               | 200 OK | 🟢 성공 |
 | 차량 상세 정보 조회        | GET /cars/{carId}                 | 200 OK | 🟢 성공 |
-| 차량 데이터 대용량 업로드  | POST /cars/upload                 |         |         | -- 테스트 예정
+| 차량 데이터 대용량 업로드  | POST /cars/upload                 |  200 OK | 🟢 성공 | 
 | 차량 모델 목록 조회       | GET /cars/models                   | 200 OK | 🟢 성공 |
 
 * 차량 등록 
@@ -108,7 +108,9 @@
 * 차량 상세 정보 조회
 <img width="1484" height="540" alt="image" src="https://github.com/user-attachments/assets/bea63360-3f54-4ba2-9942-da221e8ff9ab" />
 
-* 차량 데이터 대용량 업로드 -- 테스트 예정 
+* 차량 데이터 대용량 업로드
+<img width="1486" height="467" alt="csv 업로드 테스트" src="https://github.com/user-attachments/assets/fd760054-8f60-4fe8-bc8f-d70ef35441a3" />
+
 
 * 차량 모델 목록 조회
 <img width="1483" height="871" alt="image" src="https://github.com/user-attachments/assets/b5e0dead-bce5-4bd1-bafb-6dd06ceb03f9" />
