@@ -17,6 +17,7 @@
 - 📄 [프로젝트 개요 및 기능 명세서](https://codeit.notion.site/Dear-Carmate-bec107dd4ac04d3f910900303cdfd8c9?pvs=4)
 - 🧩 [역할 분담 (R&R)](./백엔드-RnR)
 - 🌲 [브랜치 전략](./브랜치-전략)
+- 📚 [프로젝트 계획서](https://cuddly-bull-c5e.notion.site/3-24cd92d499f880d68063f346639e7f0c)
 - 📆 [프로젝트 일정 계획](https://cuddly-bull-c5e.notion.site/3-Dear-Carmate-241d92d499f880e68d53fa042daee558?source=copy_link)
 
 #### 🧷 규칙 수립
